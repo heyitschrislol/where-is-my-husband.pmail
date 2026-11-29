@@ -85,7 +85,7 @@ MESSAGES = [
         </p>
 
         <p style='margin:16px 0; color:#5f6368;'>
-          If the button doesn’t work, copy and paste this link into your browser:
+          If the button doesn't work, copy and paste this link into your browser:
           <br/>
           <span style='font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace;'>
             https://pmail.com/verify?token=9f3c-2a11-8c0d
@@ -114,7 +114,7 @@ MESSAGES = [
         </p>
 
         <p style='margin:18px 0 0;'>
-          If you didn’t create a Pmail account, you can ignore this email.
+          If you didn't create a Pmail account, you can ignore this email.
         </p>
 
         <p style='margin-top:18px;'>
@@ -135,7 +135,7 @@ MESSAGES = [
         "subject": "Reminder: PREPARE SURPRISE IN BEDROOM CLOSET",
         "snippet": "BEFORE B GETS HOME FROM WORK",
         "date": "Aug 23",
-        "body_html": "<p>Reminder: Don’t forget to prepare the surprise <b>in the bedroom closet</b> </p>"
+        "body_html": "<p>Reminder: Don't forget to prepare the surprise <b>in the bedroom closet</b> </p>"
     },
     {
         "id": "3",
@@ -146,7 +146,10 @@ MESSAGES = [
         "date": "Aug 31",
         "body_html": """
             <p><b>Draft:</b></p>
-            <p> <s>You, my wife, are -- like -- the best wife. I have friends who also have a wife, but they aren't near as good of a wife as you.</s> (<i>--NOTE: delete practice draft and never let wife see this crap</i>)</p>
+            <p>(<i>--NOTE: delete once done.</i>)</p>
+            <p> <s>VER.1: You, my wife, are -- like -- the best wife. I have friends who also have a wife, but they aren't near as good of a wife as you.</s> </p>
+            <p> <s>VER.2: Bailey, I promise to be the best ever-lovin', ever-livin' husband that's ever existed. I promise to listen to all problems and concerns -- no matter how compound... complex -- for my fightin' Texas Aggie! Geaux Tigers, tho.</p>
+
         """
     },
 ]
